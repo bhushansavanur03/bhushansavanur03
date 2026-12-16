@@ -78,6 +78,11 @@ Implementation of an observability environment using AWS EKS, Prometheus, Grafan
 - System Reliability and Continuous Improvement
 
 ---
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=bhushansavanur03&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=bhushansavanur03\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub Statistics" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bhushansavanur03&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bhushansavanur03\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages" /> \</p>
 
 ## 💼 Professional Objective
 
